@@ -1,0 +1,32 @@
+{
+  "name": "stepfunctions-bedrock",
+  "description": "AWS Step Functions + Amazon Bedrock best-practices skill for Claude Code — a SKILL.md router plus three on-demand reference files covering layered retries with FULL jitter, per-task & state-machine timeouts, Catch/failure paths, DLQ alarms, 256 KiB payload offload to S3, Standard-vs-Express economics, Bedrock throttling & token-quota tuning, Lambda/SQS/CDK conventions, and a 14-item pipeline self-audit checklist. Compiled from official AWS documentation (each section cites its source URL).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Arturo Barrantes Vasquez",
+    "url": "https://github.com/Arcturus91"
+  },
+  "homepage": "https://github.com/Arcturus91/claude-stepfunctions-bedrock-skill",
+  "repository": "https://github.com/Arcturus91/claude-stepfunctions-bedrock-skill",
+  "license": "MIT",
+  "keywords": [
+    "aws",
+    "step-functions",
+    "state-machine",
+    "bedrock",
+    "llm",
+    "lambda",
+    "sqs",
+    "dynamodb",
+    "cdk",
+    "retry",
+    "jitter",
+    "backoff",
+    "dlq",
+    "resilience",
+    "throttling",
+    "serverless",
+    "claude-code",
+    "skill"
+  ]
+}

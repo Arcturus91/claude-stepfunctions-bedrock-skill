@@ -1,0 +1,15 @@
+{
+  "name": "stepfunctions-bedrock-skill",
+  "description": "AWS Step Functions + Amazon Bedrock resilience & best-practices skill for Claude Code.",
+  "owner": {
+    "name": "Arturo Barrantes Vasquez"
+  },
+  "plugins": [
+    {
+      "name": "stepfunctions-bedrock",
+      "source": "./",
+      "description": "Best practices for AWS Step Functions state machines that orchestrate Amazon Bedrock/LLM calls via Lambda — layered retries with FULL jitter, per-task & state-machine timeouts, Catch/failure paths, DLQ alarms, 256 KiB payload offload to S3, Standard-vs-Express choice, Bedrock throttling & token-quota tuning, Lambda/SQS/CDK conventions, and a 14-item pipeline self-audit checklist.",
+      "version": "1.0.0"
+    }
+  ]
+}
